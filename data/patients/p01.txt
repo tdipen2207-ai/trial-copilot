@@ -1,0 +1,1 @@
+Synthetic patient P01. 58-year-old woman. Stage III HER2-positive breast cancer, diagnosed 4 months ago. Completed 2 cycles of neoadjuvant chemotherapy (docetaxel, carboplatin, trastuzumab, pertuzumab). ECOG performance status 0. Left ventricular ejection fraction 62%. No brain metastases. Lives in Boston, Massachusetts.
